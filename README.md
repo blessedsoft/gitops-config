@@ -4,11 +4,11 @@ Kustomize and ArgoCD configuration for the GitOps demo application.
 
 ## Layout
 
-- `base/` — shared Deployment and Service
-- `overlays/staging/` — one replica, automatically synchronized
-- `overlays/production/` — two replicas, manually synchronized
-- `argocd/` — ArgoCD Applications
-- `namespaces.yaml` — target namespaces
+- `base/` - shared Deployment and Service
+- `overlays/staging/` - one replica, automatically synchronized
+- `overlays/production/` - two replicas, manually synchronized
+- `argocd/` - ArgoCD Applications
+- `namespaces.yaml` - target namespaces
 
 ## One-time configuration
 
