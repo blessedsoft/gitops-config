@@ -6,7 +6,7 @@ resources:
 images:
   - name: ghcr.io/REPLACE_OWNER/gitops-demo
     newName: ghcr.io/REPLACE_OWNER/gitops-demo
-    newTag: sha-d9e14038e3e945837a0c38c06487baa746ee24d8
+    newTag: sha-c2fcb387e237f070f4f72c01ee8341bedd08d3c9
 patches:
   - target:
       kind: Deployment
