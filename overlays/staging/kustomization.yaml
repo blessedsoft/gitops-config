@@ -6,7 +6,7 @@ resources:
 images:
   - name: ghcr.io/blessedsoft/gitops-demo
     newName: ghcr.io/blessedsoft/gitops-demo
-    newTag: sha-2f82dee43a0bb88fd482cc4ff864c94db0f9bfb4
+    newTag: sha-efc331f1af6655a9a134aece393a8a2e383562cf
 patches:
   - target:
       kind: Deployment
