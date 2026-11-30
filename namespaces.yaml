@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: gitops-staging
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: gitops-production

@@ -1,0 +1,17 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: gitops-staging
+resources:
+  - ../../base
+images:
+  - name: ghcr.io/REPLACE_OWNER/gitops-demo
+    newName: ghcr.io/REPLACE_OWNER/gitops-demo
+    newTag: sha-initial
+patches:
+  - target:
+      kind: Deployment
+      name: gitops-demo
+    patch: |-
+      - op: replace
+        path: /spec/replicas
+        value: 1
