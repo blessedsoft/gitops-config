@@ -4,8 +4,8 @@ namespace: gitops-production
 resources:
   - ../../base
 images:
-  - name: ghcr.io/REPLACE_OWNER/gitops-demo
-    newName: ghcr.io/REPLACE_OWNER/gitops-demo
+  - name: ghcr.io/blessedsoft/gitops-demo
+    newName: ghcr.io/blessedsoft/gitops-demo
     newTag: sha-initial
 patches:
   - target:

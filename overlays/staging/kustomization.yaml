@@ -4,8 +4,8 @@ namespace: gitops-staging
 resources:
   - ../../base
 images:
-  - name: ghcr.io/REPLACE_OWNER/gitops-demo
-    newName: ghcr.io/REPLACE_OWNER/gitops-demo
+  - name: ghcr.io/blessedsoft/gitops-demo
+    newName: ghcr.io/blessedsoft/gitops-demo
     newTag: sha-2f82dee43a0bb88fd482cc4ff864c94db0f9bfb4
 patches:
   - target:

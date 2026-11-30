@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: app
-          image: ghcr.io/REPLACE_OWNER/gitops-demo
+          image: ghcr.io/blessedsoft/gitops-demo
           ports:
             - name: http
               containerPort: 8080
